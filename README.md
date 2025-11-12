@@ -24,15 +24,3 @@ Screenshots
 - ![Home (Dark)](docs/screenshots/home_dark.png)
 - ![Stats](docs/screenshots/stats.png)
 
-How to capture
-
-- Start the app then run: `flutter screenshot -o docs/screenshots/home_light.png`
-
-Run
-
-- `flutter pub get`
-- `flutter run`
-
-LinkedIn blurb
-
-- Built as a tiny Flutter UI demo featuring Material 3, animated values, and clean navigation/state.
